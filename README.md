@@ -1,112 +1,66 @@
-# Hi, I'm Jiang Lin · 江凛
+<div align="center">
 
-### Building Intelligent Systems.
+# Jiang Lin · 江凛
 
-**AI Systems Developer · Independent Product Builder**
+**游戏系统与数值设计 · 软件工程 · AI 应用**
 
-AI Agents / Management Science / Software Engineering
+我在华南理工大学就读软件工程与工商管理双学位，关注游戏中的风险收益、资源循环与成长节奏，也用软件原型和模拟验证设计。
 
-> From ideas to working systems.
->
-> 从想法出发，让系统真正落地。
+[公开项目](#公开项目) · [游戏与系统实践](#游戏与系统实践) · [技术方向](#技术方向)
 
----
+</div>
 
-## About Me · 关于我
+## 公开项目
 
-I'm a developer and product builder interested in the intersection of artificial intelligence, management science, and software engineering.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-My work explores how intelligent agents, organizational structures, decision models, and software systems can work together to solve practical problems.
+### [AOM Studio](https://github.com/JiangLin1297/Agent-Organization-Management)
 
-I enjoy transforming abstract ideas into structured, testable, and usable products — from multi-agent applications and business decision systems to interactive games.
+多智能体协作的桌面工作台，探索角色分工、任务交接、上下文管理与人工审核。桌面端处于开发阶段。
 
-我关注人工智能与管理科学的交叉应用，探索如何通过智能体协作、组织设计、决策建模与软件工程，将复杂问题转化为可执行、可验证的产品。
+`Electron` · `React` · `TypeScript` · `SQLite`
 
-## Flagship Project · 核心项目
+[研究记录](https://github.com/JiangLin1297/Agent-Organization-Management/tree/main/research/v5.5)
 
-### [AOM Studio — Agent Organizational Management](https://github.com/JiangLin1297/Agent-Organization-Management)
+</td>
+<td width="50%" valign="top">
 
-*What if AI agents could work as an organization, rather than isolated assistants?*
+### [CourseTablePlus](https://github.com/JiangLin1297/CourseTablePlus)
 
-A research and product initiative exploring organizational management for multi-agent systems.
+面向校园场景的跨平台课程与学业任务管理工具。
 
-- Role-based agent organization and task delegation
-- Context management and token efficiency research
-- Model-independent organizational architecture
-- Auditable workflows, review, and human oversight
-- Desktop workspace for AI collaboration
+`Vue 3` · `uni-app`
 
-**Research:** V5.5 research prototype and experimental records.
+</td>
+</tr>
+</table>
 
-**Product:** Desktop pre-alpha under development. Cross-provider live acceptance remains pending.
-
-**Stack:** Electron · React · TypeScript · SQLite
-
-[Repository](https://github.com/JiangLin1297/Agent-Organization-Management) · [Research Archive](https://github.com/JiangLin1297/Agent-Organization-Management/tree/main/research/v5.5) · [Development Preview](https://github.com/JiangLin1297/Agent-Organization-Management/pull/5)
-
-## Selected Open Repositories · 公开项目
-
-| Project | Description | Technologies |
-| --- | --- | --- |
-| [StockMind](https://github.com/JiangLin1297/stock-analysis-agent) | Multi-agent financial analysis, structured debate, strategy evaluation, and backtesting. | Python, PySide6, LLM |
-| [Freight Optimization Agent](https://github.com/JiangLin1297/Freight-Comparison-and-Optimization-Agent) | AI-assisted freight comparison, route selection, and multi-criteria decision support. | Python, FastAPI, Vue |
-| [FundButler](https://github.com/JiangLin1297/FundButler) | Local-first asset analytics and AI-assisted portfolio research, extended from ZFundPilot. | Python, FastAPI, React |
-| [CourseTablePlus](https://github.com/JiangLin1297/CourseTablePlus) | Cross-platform course scheduling and academic task management. | Vue 3, uni-app |
-| [ZK-Campus Passport](https://github.com/JiangLin1297/ZK-Campus-Passport) | Team research and prototyping for privacy-preserving campus credential verification. | Web3, Zero-Knowledge Proofs |
-
-## Beyond Public Repositories · 其他工程实践
-
-### Business Decision Simulation
-
-A team project exploring AI-assisted enterprise management through reproducible simulations, scenario comparison, financial models, and human-in-the-loop decision approval.
-
-### Enterprise Workflow System
-
-Enterprise software development covering project tracking, weekly reporting, task supervision, performance evaluation, and internal infrastructure deployment.
-
-### MOONLAND
-
-An in-development 2D action Roguelite combining combat, procedural exploration, extraction mechanics, inventory economics, and base progression.
-
-Built with Unity and C#.
-
-Source code for these projects is currently private.
-
-## Technical Focus · 技术方向
-
-| Domain | Technologies & Interests |
+| 其他公开作品 | 项目方向 |
 | --- | --- |
-| Artificial Intelligence | LLM Applications, Multi-Agent Systems, MCP, Tool Calling |
-| Software Engineering | Python, TypeScript, JavaScript, C# |
-| Frontend & Desktop | React, Vue, Electron, PySide6 |
-| Backend & Data | FastAPI, SQLite, Data Analysis |
-| Game Development | Unity, URP 2D, Game Systems Design |
-| Infrastructure | Linux, Nginx, Cloud and NAS Deployment |
-| Management Science | Organizational Design, Decision Simulation, Applied Optimization |
+| [StockMind](https://github.com/JiangLin1297/stock-analysis-agent) | 多智能体分析、策略评估与回测 |
+| [FundButler](https://github.com/JiangLin1297/FundButler) | 本地优先的资产分析与组合研究 |
+| [Freight Optimization Agent](https://github.com/JiangLin1297/Freight-Comparison-and-Optimization-Agent) | 运费比较、路线选择与多指标决策 |
+| [ZK-Campus Passport](https://github.com/JiangLin1297/ZK-Campus-Passport) | 保护隐私的校园凭证验证原型 |
 
-## Research Interests · 研究兴趣
+## 游戏与系统实践
 
-- Organizational structures and coordination in multi-agent systems
-- Context efficiency and division of labor
-- AI-assisted decision-making and business simulation
-- Operations research and applied optimization
-- Human oversight, evaluation, and trustworthy AI workflows
+| 项目 | 设计与验证 |
+| --- | --- |
+| **《月之大陆》MoonLand** · Unity / C# | 设计搜打撤资源循环、角色成长、分品质掉落与基地经济。将掉落配置与模拟分布对照，并验证撤离、死亡和保险箱的结算差异。 |
+| **《长宁》** · Unity | 担任叙事解谜项目负责人，规划章节流程和分支，设计接线与轨道谜题的验证规则，组织原型联调。已有版本在 TapTap 发布。 |
+| **企业项目与周报协作** | 梳理周报录入与负责人汇总，将自然周计算、重复提交校验和数据同步规则落到页面与测试。 |
+| **企业经营决策仿真** | 探索多部门经营决策、情景模拟和方案比较。 |
 
-## Currently Building · 当前方向
+## 技术方向
 
-- AOM Studio: an organizational workspace for AI agents.
-- Intelligent applications that connect AI with real-world business workflows.
-- Interactive systems combining simulation, game mechanics, and software engineering.
+- **游戏设计**　成长曲线、资源产消、掉落概率与规则验证
+- **原型开发**　Unity、C#、Python、TypeScript、Vue、React
+- **AI 应用**　多智能体工作流、工具调用、Codex 与 Claude Code 辅助开发
 
-## Connect · 联系与合作
+<div align="center">
 
-I'm interested in research collaboration, AI engineering, and building practical software products.
+项目交流欢迎通过对应仓库的 Issues 联系。
 
-- GitHub: [@JiangLin1297](https://github.com/JiangLin1297)
-- Feedback and collaboration: via project Issues
-
----
-
-*Design thoughtfully. Build systematically. Verify rigorously.*
-
-认真设计，系统构建，严谨验证。
+</div>
